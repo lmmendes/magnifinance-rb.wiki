@@ -39,7 +39,7 @@ This are the possible values of `PaymentMethod` attribute of the [Receipt_Create
 ## Currency
 
 |Value| Description |
-+----+---------------+
+|----|---------------|
 | 3 | Australian Dollar|
 | 7 | Canadian Dollar|
 | 27 | Cape Verdean escudo|
