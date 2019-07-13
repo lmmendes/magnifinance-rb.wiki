@@ -3,7 +3,7 @@ Welcome to the magnifinance-rb wiki!
 
 Invoice Type
 
-| Type | Description |
+| Value | Description |
 |-----|---------|
 | B | Orçamento|
 | C | Nota Crédito|
@@ -16,10 +16,12 @@ Invoice Type
 | Y | Guia de Remessa|
 | Z | Nota de Encomenda|
 
-## Payment methods for [Receipt_Create](https://app.magnifinance.com/Magni_API/Magni_API.asmx?op=Receipt_Create) method:
+## Payment methods for Receipt_Create method:
 
-This are the possible values of `PaymentMethod` attribute:
+This are the possible values of `PaymentMethod` attribute of the [Receipt_Create](https://app.magnifinance.com/Magni_API/Magni_API.asmx?op=Receipt_Create) method:
 
+| Value | Description |
+|-----|---------|
 | 1 | Cartão de Crédito |
 | 2 | Cartão de Débito |
 | 3 | Cheque Bancário |
