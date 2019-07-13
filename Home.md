@@ -15,3 +15,21 @@ Invoice Type
 | W | Guia de Transporte|
 | Y | Guia de Remessa|
 | Z | Nota de Encomenda|
+
+## Payment methods for [Receipt_Create](https://app.magnifinance.com/Magni_API/Magni_API.asmx?op=Receipt_Create) method:
+
+This are the possible values of `PaymentMethod` attribute:
+
+| 1 | Cartão de Crédito |
+| 2 | Cartão de Débito |
+| 3 | Cheque Bancário |
+| 4 | Cheque ou Cartão Oferta |
+| 5 | Compensação de Saldos em Conta Corrente |
+| 6 | Dinheiro Eletrónico |
+| 7 | Letra Comercial |
+| 8 | Referência de Pagamento Multibanco |
+| 9 | Numerário |
+| 10 | Outros |
+| 11 | Permuta de Bens |
+| 12 | Transferência Bancária ou Débito Direto Autorizado |
+| 13 | Ticket Restaurante |
