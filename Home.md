@@ -35,3 +35,35 @@ This are the possible values of `PaymentMethod` attribute of the [Receipt_Create
 | 11 | Permuta de Bens |
 | 12 | Transferência Bancária ou Débito Direto Autorizado |
 | 13 | Ticket Restaurante |
+
+## Currency
+
+|Value| Description |
++----+---------------+
+| 3 | Australian Dollar|
+| 7 | Canadian Dollar|
+| 27 | Cape Verdean escudo|
+| 8 | Czech Koruna|
+| 9 | Danish Krone|
+| 1 | EURO|
+| 4 | GBP|
+| 10 | Hong Kong Dollar|
+| 11 | Hungarian Forint|
+| 12 | Israeli New Sheqel|
+| 13 | Japanese Yen|
+| 29 | Kwanza angolano|
+| 14 | Malaysian Ringgit|
+| 15 | Mexican Peso|
+| 17 | New Zealand Dollar|
+| 16 | Norwegian Krone|
+| 18 | Philippine Peso|
+| 19 | Polish Zloty|
+| 5 | Real Brasileiro|
+| 21 | Singapore Dollar|
+| 28 | South African Rand|
+| 22 | Swedish Krona|
+| 23 | Swiss Franc|
+| 24 | Taiwan New Dollar|
+| 25 | Thai Baht|
+| 26 | Turkish Lira|
+| 2 | US Dollar|
